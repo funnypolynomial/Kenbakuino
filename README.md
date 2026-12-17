@@ -14,8 +14,8 @@ See **kenbakuino.txt** for detailed information about the sketch.  It attempts t
 
 **Note** if you download the **zip** from GitHub, after unzipping you will need to rename the "Kenbakuino-master" folder to just "Kenbakuino" since the IDE requires the folder to match the ino filename.
 
-**You can now buy a [kit](https://www.adwaterandstir.com/kenbak/) which uses the sketch and more closely matches the look of the original.**
-
+**You can now buy a [kit](https://www.adwaterandstir.com/kenbak/) which uses the sketch and more closely matches the look of the original.**  
+---
 Changes since the original:
 
 **Dec '18** Extension #8: Send/Receive Memory over Serial. See serial.txt
@@ -49,6 +49,10 @@ Turn RUN LED off when HALT encountered or STOP pressed (see MCP_LEGACY_RUN_LED).
 **May '25** 
 Corrected 74HC595 connections to LEDs (Q0==LED7) in Pins.h schematic. No code change.
 
+**Dec '26** 
+RIP John Blankenbaker (1929–2026).  
+
+---
 Schematic (taken from PINS.H)
 ````
 #ifndef pins_h
